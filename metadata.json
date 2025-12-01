@@ -1,0 +1,5 @@
+{
+  "name": "QA Autonomy Hub",
+  "description": "A Full-Stack Autonomous QA Platform that generates STPs, STDs, Automation Scripts, and Insights from raw User Stories using AI Agents.",
+  "requestFramePermissions": []
+}
